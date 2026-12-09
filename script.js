@@ -10,3 +10,9 @@ if ( angka % 2 === 0){
 } else{
     alert (angka + 'adalah bilangan GANJIL');
 }
+
+var nilaiAwal = 1;
+while(nilaiAwal <= 10){
+    console.log('Angkot No. ' + nilaiAwal + 'beroperasi dengan baik');
+    nilaiAwal++;
+}
