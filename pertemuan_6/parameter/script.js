@@ -1,8 +1,9 @@
 function tambah(a,b){
-    return a + b;
+    var hasil = 0;
+    for ( var i = 0; i < arguments.length; i++){
+     hasil += arguments[i];
+    }
+      return hasil;
 }
 
-var a = parseInt(prompt('Masukan nilai 1 :'));
-var b = parseInt(prompt('Masukan nilai 2 :'));
-var hasil = tambah(a*2,b*2);
-console.log(hasil);
+var coba = tambah(1,2,3);
